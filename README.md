@@ -2,6 +2,8 @@
 
 A full-stack B2B electric scooter dealer management and operations web application built with **Next.js**, **Express**, **Prisma ORM**, and **Socket.io**.
 
+🌐 **Live Frontend Demo:** [frontend-beige-eight-85.vercel.app](https://frontend-beige-eight-85.vercel.app)
+
 ---
 
 ## Overview
